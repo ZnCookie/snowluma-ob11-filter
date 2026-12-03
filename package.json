@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "OneBot v11 Reverse WebSocket filtering middleware for SnowLuma, compatible with go-cqhttp filter.json",
   "type": "module",
+  "license": "MIT",
   "main": "dist/index.js",
   "scripts": {
     "dev": "tsx src/index.ts",
