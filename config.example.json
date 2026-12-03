@@ -1,0 +1,26 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "logLevel": "info",
+  "routes": [
+    {
+      "name": "bot-main",
+      "path": "/onebot/v11",
+      "selfId": "123456789",
+      "upstream": "wss://remote-onebot-server.example.com/onebot/v11/ws",
+      "accessToken": "",
+      "filterFile": "./filters/example.json",
+      "passThroughMetaEvent": false
+    },
+    {
+      "name": "bot-default",
+      "path": "/onebot/v11",
+      "upstream": "wss://remote-onebot-server.example.com/onebot/v11/ws",
+      "accessToken": "",
+      "filterFile": "./filters/example.json",
+      "passThroughMetaEvent": false
+    }
+  ]
+}

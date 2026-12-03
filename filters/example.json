@@ -1,0 +1,24 @@
+{
+  ".or": [
+    {
+      "post_type": "meta_event"
+    },
+    {
+      "post_type": "message",
+      "message_type": "private",
+      "raw_message": {
+        ".regex": "^(/|!!)"
+      }
+    },
+    {
+      "post_type": "message",
+      "message_type": "group",
+      "group_id": {
+        ".in": [123456789, 987654321]
+      },
+      "raw_message": {
+        ".regex": "^(/|!!)"
+      }
+    }
+  ]
+}
